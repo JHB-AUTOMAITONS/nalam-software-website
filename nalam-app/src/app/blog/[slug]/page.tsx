@@ -53,23 +53,29 @@ const inlineLinkClass = "font-medium text-emerald-onlight underline underline-of
  * Renders paragraph text, turning `[anchor](/internal-path)` into a Next.js
  * <Link> and `[anchor](https://…)` into an external link that opens in a new
  * tab. Anything else stays plain text.
+ *
+ * React keys are a sequential counter ("inline-link-0", …), never derived from
+ * the href: keys are serialized into the RSC payload, and a path-like key such
+ * as "/contact-316" is discovered and crawled by Google as a (404) URL.
  */
 function renderInline(text: string): ReactNode[] {
   const nodes: ReactNode[] = [];
   const pattern = /\[([^\]]+)\]\((\/[^)\s]*|https?:\/\/[^)\s]+)\)/g;
   let lastIndex = 0;
+  let linkCount = 0;
   let match: RegExpExecArray | null;
 
   while ((match = pattern.exec(text)) !== null) {
     if (match.index > lastIndex) nodes.push(text.slice(lastIndex, match.index));
+    const key = `inline-link-${linkCount++}`;
     nodes.push(
       match[2].startsWith("/") ? (
-        <Link key={`${match[2]}-${match.index}`} href={match[2]} className={inlineLinkClass}>
+        <Link key={key} href={match[2]} className={inlineLinkClass}>
           {match[1]}
         </Link>
       ) : (
         <a
-          key={`${match[2]}-${match.index}`}
+          key={key}
           href={match[2]}
           target="_blank"
           rel="noopener noreferrer"

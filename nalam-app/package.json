@@ -10,7 +10,8 @@
     "build": "next build",
     "build:hostinger": "node scripts/build-hostinger.mjs",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "check:rsc-keys": "node scripts/check-rsc-keys.mjs"
   },
   "dependencies": {
     "framer-motion": "^13.4.0",
