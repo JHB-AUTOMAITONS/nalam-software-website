@@ -18,6 +18,7 @@ import { cloudBasedVsOnPremiseHospitalManagementSoftware } from "./blog-posts/cl
 import { clinicAppointmentSchedulingSoftware } from "./blog-posts/clinic-appointment-scheduling-software";
 import { clinicPatientRecordsAndBilling } from "./blog-posts/clinic-patient-records-and-billing";
 import { digitalMedicalRecordsSoftwareHospitals } from "./blog-posts/digital-medical-records-software-hospitals";
+import { electronicHealthRecordEmrSoftware } from "./blog-posts/electronic-health-record-emr-software";
 import { electronicMedicalRecordsSoftware } from "./blog-posts/electronic-medical-records-software";
 import { electronicMedicalRecordsSoftwareGuide } from "./blog-posts/electronic-medical-records-software-guide";
 import { emergencyMedicalRecordsSoftware } from "./blog-posts/emergency-medical-records-software";
@@ -85,6 +86,7 @@ export interface BlogPost {
 
 async function loadPosts(): Promise<BlogPost[]> {
   return [
+    electronicHealthRecordEmrSoftware,
     hospitaalbestuursagtewareSuidAfrika,
     digitalMedicalRecordsSoftwareHospitals,
     emergencyMedicalRecordsSoftware,
