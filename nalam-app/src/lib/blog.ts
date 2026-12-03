@@ -29,6 +29,7 @@ import { hospitaalbestuursagtewareSuidAfrika } from "./blog-posts/hospitaalbestu
 import { hospitalAdministrationSoftwareGuide } from "./blog-posts/hospital-administration-software-guide";
 import { hospitalInformationSystemVsHospitalManagementSystem } from "./blog-posts/hospital-information-system-vs-hospital-management-system";
 import { hospitalManagementSoftwareCostIndia } from "./blog-posts/hospital-management-software-cost-india";
+import { hospitalManagementSystemSriLanka } from "./blog-posts/hospital-management-system-sri-lanka";
 import { hospitalManagementSoftwareFeatures } from "./blog-posts/hospital-management-software-features";
 import { hospitalManagementSoftwarePatientDataSecurity } from "./blog-posts/hospital-management-software-patient-data-security";
 import { hospitalPatientFlowManagement } from "./blog-posts/hospital-patient-flow-management";
@@ -86,6 +87,7 @@ export interface BlogPost {
 
 async function loadPosts(): Promise<BlogPost[]> {
   return [
+    hospitalManagementSystemSriLanka,
     electronicHealthRecordEmrSoftware,
     hospitaalbestuursagtewareSuidAfrika,
     digitalMedicalRecordsSoftwareHospitals,
