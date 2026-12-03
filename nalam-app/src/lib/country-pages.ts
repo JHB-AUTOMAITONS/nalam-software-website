@@ -99,7 +99,8 @@ export const countryPages: Record<CountrySlug, CountryPage> = {
     path: "/hospital-management-software-sri-lanka",
     primaryKeyword: "Hospital Management Software Sri Lanka",
     relatedKeywords: [
-      "Hospital Management System Sri Lanka",
+      "HMS Software Sri Lanka",
+      "Private Hospital Software Sri Lanka",
       "Healthcare Management Software Sri Lanka",
       "Laboratory Management Software Sri Lanka",
       "Clinic Management Software Sri Lanka",
@@ -112,7 +113,7 @@ export const countryPages: Record<CountrySlug, CountryPage> = {
     heroIntro:
       "Nalam Software provides connected hospital, laboratory and clinic management software. For private hospitals, laboratories and clinics in Sri Lanka, it brings registration, consultation, admission, laboratory, pharmacy and billing onto a single patient record.",
     heroSupport:
-      "This page is written for owners and administrators comparing hospital management software in Sri Lanka, and covers what to evaluate and which local requirements to check before a demo.",
+      "This page is for owners and administrators evaluating Nalam's hospital management software in Sri Lanka. It covers what the software does, the local requirements to raise with our team and how to request a demo.",
     heroImage: {
       src: "/images/solutions/hospital.png",
       alt: "Doctor reviewing patient information on a tablet beside a hospital bed, illustrating connected hospital patient care",
@@ -167,15 +168,15 @@ export const countryPages: Record<CountrySlug, CountryPage> = {
     considerations: [
       {
         title: "Registration of private medical institutions",
-        body: "Under the Private Medical Institutions Registration Act, No. 21 of 2006, a private medical institution may not be established or operated without a Certificate of Registration, and applications go to the Private Health Services Regulatory Council through the Provincial Director of Health Services. Confirm which registration applies to your hospital, laboratory or clinic, and whether any record-keeping it expects affects how you configure software.",
+        body: "Under the Private Medical Institutions (Registration) Act, No. 21 of 2006, a private medical institution may only be operated under the authority of a Certificate of Registration, and applications go to the Private Health Services Regulatory Council through the Provincial Director of Health Services. Confirm which registration applies to your hospital, laboratory or clinic, and whether any record-keeping it expects affects how you configure software.",
       },
       {
         title: "Personal data protection",
-        body: "The Personal Data Protection Act, No. 9 of 2022 established a Data Protection Authority and is being brought into operation in stages. Published commencement dates for the remaining parts have changed, and the Authority's own background page may lag behind, so confirm the current position with the Authority and ask any vendor how access control, storage and breach handling would be handled for patient data.",
+        body: "The Personal Data Protection Act, No. 9 of 2022 established a Data Protection Authority and is being brought into operation in stages under amendments made by Act No. 22 of 2025. Gazette Extraordinary No. 2498/16 of 22 July 2026 appointed 1 January 2027 for sections 2 and 3 and Parts I and III of the Act; other provisions follow separate orders, and some of the Authority's own pages still show earlier dates. Confirm the current position with the Authority, and ask any vendor how access control, storage and breach handling would be handled for patient data.",
       },
       {
         title: "National digital health direction",
-        body: "The Ministry of Health's 2023 Digital Health Blueprint centres on a National Electronic Health Record, and the Ministry's companion National Digital Health Guidelines and Standards describe an API for electronic medical record systems to communicate with it. Those guidelines say private institutions follow them on an opt-in basis, while adherence is mandatory in the Ministry's own software enlisting process. Nalam makes no claim of enlistment or integration with any national system, so check which of these applies to you and raise it early.",
+        body: "The Ministry of Health's 2023 Digital Health Blueprint sets out its digital health plans, including a national electronic health record, and the Ministry's National Digital Health Guidelines and Standards provide guidance for digital health solutions in state and private healthcare institutions. Nalam makes no claim of enlistment, approval or integration with any national system, so check with the Ministry how these apply to you and raise it early.",
       },
       {
         title: "Language, hosting, training and support",
@@ -185,10 +186,14 @@ export const countryPages: Record<CountrySlug, CountryPage> = {
     sourcesNote: "Check current requirements directly with these official sources:",
     sources: [
       {
-        label: "Private Medical Institutions Registration Act, No. 21 of 2006 (Sri Lanka Law)",
-        url: "https://www.srilankalaw.lk/revised-statutes/alphabetical-list-of-statutes/938-private-medical-institutions-registration-act.html",
+        label: "Private Medical Institutions (Registration) Act, No. 21 of 2006 (official text)",
+        url: "https://documents.gov.lk/view/acts/2006/7/21-2006_E.pdf",
       },
-      { label: "Data Protection Authority of Sri Lanka", url: "https://dpa.gov.lk/" },
+      { label: "Data Protection Authority of Sri Lanka", url: "https://www.dpa.gov.lk/" },
+      {
+        label: "Gazette Extraordinary No. 2498/16 (22 July 2026): PDPA commencement order",
+        url: "https://documents.gov.lk/view/egz/2026/7/2498-16_E.pdf",
+      },
       {
         label: "Sri Lanka Digital Health Blueprint (Ministry of Health, 2023)",
         url: "https://www.health.gov.lk/wp-content/uploads/2022/08/Digital-Health-Blue-Print-Full-Book-01.11.2023-Final.pdf",
@@ -198,6 +203,14 @@ export const countryPages: Record<CountrySlug, CountryPage> = {
         url: "https://www.health.gov.lk/wp-content/uploads/2023/11/NDHGS-v2.pdf",
       },
       { label: "Ministry of Health, Sri Lanka", url: "https://www.health.gov.lk/" },
+    ],
+    relatedArticles: [
+      {
+        title: "Hospital Management System in Sri Lanka: A Complete Guide for Modern Hospitals",
+        description:
+          "What an HMS is, how it works, workflow examples, key features, benefits, selection and implementation.",
+        slug: "hospital-management-system-sri-lanka",
+      },
     ],
     faqs: [
       {

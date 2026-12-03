@@ -8,9 +8,18 @@ import type { BlogPost } from "../blog";
  *
  * Cannibalization: /hospital-management-software-sri-lanka (country landing
  * page) owns "Hospital Management Software Sri Lanka" and the commercial
- * "demo" intent. This article owns the "system" phrasing and the
- * informational/guide intent, and links to the landing page with a
- * non-exact anchor.
+ * intent (NALAM product capabilities, local requirements to raise with us,
+ * demo CTA). This article owns the "system" phrasing and the informational
+ * intent (what an HMS is, how it works, workflow examples, features,
+ * benefits, selection, implementation). It keeps NALAM to a short summary and
+ * sends product/demo intent to the landing page; the landing page links back
+ * via relatedArticles. Do not add "hospital management software Sri Lanka"
+ * to this post's keywords or headings.
+ *
+ * Internal links point only to posts not committed as drafts.
+ * digital-medical-records-software-hospitals, emergency-medical-records-software
+ * and electronic-health-record-emr-software were committed as drafts and are
+ * deliberately NOT linked until confirmed live.
  *
  * Claims about NALAM stay within constants.ts / solutions-content.ts (HMS) and
  * the Sri Lanka country page: registration-to-discharge journey, doctor
@@ -29,8 +38,11 @@ import type { BlogPost } from "../blog";
  * Registration Act No. 21 of 2006; PDPA No. 9 of 2022 as amended by Act No. 22
  * of 2025, with Gazette Extraordinary No. 2498/16 (22 Jul 2026) appointing
  * 1 Jan 2027 for key provisions (Parts I and III) while other parts remain
- * pending; Ministry of Health Digital Health Blueprint (2023) and National
- * Digital Health Guidelines and Standards (opt-in for private institutions).
+ * pending (DPA's own est.php page still shows the superseded 18 Mar 2025
+ * date); Ministry of Health Digital Health Blueprint (2023) and National
+ * Digital Health Guidelines and Standards (guidelines for state and private
+ * institutions). The "opt-in for private institutions / mandatory for
+ * software enlisting" detail could not be re-verified and is not used.
  *
  * Ubersuggest (Sri Lanka, locId 2144, retrieved 3 Dec 2026): "hospital
  * management system sri lanka" 0/month, SD 4; "hospital management system"
@@ -49,17 +61,18 @@ export const hospitalManagementSystemSriLanka: BlogPost = {
   title: "Hospital Management System in Sri Lanka: A Complete Guide for Modern Hospitals",
   seoTitle: "Hospital Management System Sri Lanka: Complete Guide | NALAM",
   description:
-    "A hospital management system in Sri Lanka helps private hospitals manage patient records, departments, billing and operations digitally. Features and how to choose.",
+    "What is a hospital management system and how does it work? A guide for Sri Lankan hospitals to HMS features, workflows, benefits, selection and implementation.",
   metaDescription:
-    "How a hospital management system in Sri Lanka helps hospitals manage patient records, OPD and IPD, lab, pharmacy and billing, plus how to choose one.",
+    "Hospital management system in Sri Lanka explained: what an HMS is, how it works, workflow examples, key features, benefits and how to choose one.",
   primaryKeyword: "hospital management system Sri Lanka",
   secondaryKeywords: [
-    "hospital management software Sri Lanka",
     "HMS software Sri Lanka",
     "hospital software Sri Lanka",
     "private hospital management system Sri Lanka",
     "healthcare management software Sri Lanka",
     "hospital information system Sri Lanka",
+    "what is a hospital management system",
+    "how hospital management system works",
     "digital hospital management system",
     "hospital administration software",
     "hospital operations management software",
@@ -89,7 +102,7 @@ export const hospitalManagementSystemSriLanka: BlogPost = {
     },
     {
       type: "paragraph",
-      text: "This guide explains what a hospital management system (HMS) is, which features matter, what benefits to expect realistically, how to choose and implement one, and what NALAM Healthcare's Hospital Management System documents today.",
+      text: "This guide explains what a hospital management system (HMS) is, how it works day to day, which features matter, what benefits to expect realistically, and how to choose and implement one.",
     },
 
     { type: "heading", level: 2, id: "what-is-a-hospital-management-system", text: "What Is a Hospital Management System?" },
@@ -99,7 +112,7 @@ export const hospitalManagementSystemSriLanka: BlogPost = {
     },
     {
       type: "paragraph",
-      text: "HMS stands for Hospital Management System. The term overlaps with hospital information system (HIS) and hospital management software; vendors use these names differently, so it is more useful to look at what a product actually covers.",
+      text: "HMS stands for Hospital Management System. The term overlaps with hospital information system (HIS) and hospital management software; vendors use these names differently, so it is more useful to look at what a product actually covers. Our article on [how a hospital information system differs from an HMS](/blog/hospital-information-system-vs-hospital-management-system) explains the distinction.",
     },
     {
       type: "paragraph",
@@ -144,7 +157,42 @@ export const hospitalManagementSystemSriLanka: BlogPost = {
     },
     {
       type: "paragraph",
-      text: "Sri Lanka also has a national digital health direction. The Ministry of Health's [Digital Health Blueprint](https://www.health.gov.lk/wp-content/uploads/2022/08/Digital-Health-Blue-Print-Full-Book-01.11.2023-Final.pdf) (2023) centres on a National Electronic Health Record, and its [National Digital Health Guidelines and Standards](https://www.health.gov.lk/wp-content/uploads/2023/11/NDHGS-v2.pdf) describe how electronic medical record systems may connect to it, on an opt-in basis for private institutions. Hospitals that already keep organized digital records are better placed to respond as this direction develops.",
+      text: "Sri Lanka also has a national digital health direction. The Ministry of Health's [Digital Health Blueprint](https://www.health.gov.lk/wp-content/uploads/2022/08/Digital-Health-Blue-Print-Full-Book-01.11.2023-Final.pdf) (2023) sets out its plans for digital health, including a national electronic health record, and the Ministry's [National Digital Health Guidelines and Standards](https://www.health.gov.lk/wp-content/uploads/2023/11/NDHGS-v2.pdf) provide guidance for digital health solutions in state and private healthcare institutions. How these apply to an individual private hospital is worth confirming with the Ministry. Either way, hospitals that already keep organized digital records are better placed as this direction develops.",
+    },
+
+    { type: "heading", level: 2, id: "how-does-a-hospital-management-system-work", text: "How Does a Hospital Management System Work?" },
+    {
+      type: "paragraph",
+      text: "A hospital management system works by giving every patient one digital record and letting each department add to it. Registration creates the record, and every later step, whether a consultation, test, prescription, admission or bill, is linked to it. Departments see what came before, and administrators see the combined picture.",
+    },
+    { type: "heading", level: 3, id: "workflow-example-outpatient-visit", text: "Workflow Example: An Outpatient Visit" },
+    {
+      type: "list",
+      ordered: true,
+      items: [
+        "The front desk searches for the patient, opens the existing record or registers a new one, and books the consultant's session.",
+        "The doctor reviews the patient's history on screen, records findings and orders a blood test and a medicine.",
+        "The laboratory receives the test order digitally, processes the sample and releases the result to the same record.",
+        "The pharmacy dispenses against the electronic prescription, and stock is reduced as medicines are issued.",
+        "Billing collects the consultation, test and medicine charges into one itemized bill.",
+        "On the next visit, the doctor sees the result and prescription without asking for paper reports.",
+      ],
+    },
+    { type: "heading", level: 3, id: "workflow-example-inpatient-admission", text: "Workflow Example: An Inpatient Admission" },
+    {
+      type: "list",
+      ordered: true,
+      items: [
+        "A doctor decides to admit a patient seen in OPD or emergency; admission starts from the existing record, so details are not re-entered.",
+        "Ward teams record treatment during the stay, and further tests, imaging and medicines are ordered digitally.",
+        "If surgery is needed, the procedure is recorded against the same patient.",
+        "Charges for the room, procedures, tests and medicines accumulate on the patient's account, including any insurance details.",
+        "At discharge, the team draws on what was recorded during the stay, and the final bill is produced from the system.",
+      ],
+    },
+    {
+      type: "paragraph",
+      text: "The same principle, capture once and share with permission, is what makes [hospital patient flow](/blog/hospital-patient-flow-management) easier to manage. How much of this a particular product automates varies, so walk through your own workflows in any demonstration.",
     },
 
     { type: "heading", level: 2, id: "key-features-of-a-hospital-management-system-for-sri-lankan-hospitals", text: "Key Features of a Hospital Management System for Sri Lankan Hospitals" },
@@ -174,7 +222,7 @@ export const hospitalManagementSystemSriLanka: BlogPost = {
     { type: "heading", level: 3, id: "doctor-and-appointment-management", text: "Doctor and Appointment Management" },
     {
       type: "paragraph",
-      text: "Many private hospitals in Sri Lanka run consultant clinics with several doctors working different sessions. Appointment management keeps doctor schedules and bookings in one place, so the front desk can see availability and doctors can see their consultations and workload.",
+      text: "Many private hospitals in Sri Lanka run consultant clinics with several doctors working different sessions. Appointment management keeps doctor schedules and bookings in one place, so the front desk can see availability and doctors can see their consultations and workload. See our guide to [medical appointment scheduling software](/blog/medical-appointment-scheduling-software) for more.",
     },
 
     { type: "heading", level: 3, id: "laboratory-management", text: "Laboratory Management" },
@@ -204,7 +252,7 @@ export const hospitalManagementSystemSriLanka: BlogPost = {
     { type: "heading", level: 3, id: "emergency-and-surgery-management", text: "Emergency and Surgery Management" },
     {
       type: "paragraph",
-      text: "Emergency cases and surgeries generate time-sensitive records. Managing them in the same system as the rest of the hospital means the emergency team can see an existing patient's history, and surgical records become part of the patient's complete record. Our guide to [emergency medical records software](/blog/emergency-medical-records-software) covers this area in more detail.",
+      text: "Emergency cases and surgeries generate time-sensitive records. Managing them in the same system as the rest of the hospital means the emergency team can see an existing patient's history, and surgical records become part of the patient's complete record.",
     },
 
     { type: "heading", level: 3, id: "inventory-management", text: "Inventory Management" },
@@ -241,7 +289,7 @@ export const hospitalManagementSystemSriLanka: BlogPost = {
     },
     {
       type: "paragraph",
-      text: "Organized digital records are also the starting point for good patient record management. Read more in our guide to [digital medical records software for hospitals](/blog/digital-medical-records-software-hospitals).",
+      text: "Organized digital records are also the starting point for good patient record management. Read more in our guide to [electronic medical records software](/blog/electronic-medical-records-software).",
     },
 
     { type: "heading", level: 2, id: "manual-vs-digital-hospital-management-system", text: "Manual Hospital Management vs Digital Hospital Management System" },
@@ -291,11 +339,11 @@ export const hospitalManagementSystemSriLanka: BlogPost = {
     },
     {
       type: "paragraph",
-      text: "Sri Lanka-specific points deserve early attention. Ask which languages screens, prescriptions and reports support, since patients and staff may use Sinhala, Tamil and English. Ask where data is hosted. The [Personal Data Protection Act, No. 9 of 2022](https://dpa.gov.lk/) is being brought into operation in stages; a [July 2026 Gazette](https://documents.gov.lk/view/egz/2026/7/2498-16_E.pdf) appointed 1 January 2027 for key provisions. Confirm your obligations with the Data Protection Authority or legal counsel, and ask each vendor how access control, storage and breach handling would work. Private hospitals should also confirm what their registration under the Private Medical Institutions Registration Act, No. 21 of 2006 expects of their record keeping.",
+      text: "Sri Lanka-specific points deserve early attention. Ask which languages screens, prescriptions and reports support, since patients and staff may use Sinhala, Tamil and English. Ask where data is hosted. The Personal Data Protection Act, No. 9 of 2022 is being brought into operation in stages under amendments made by Act No. 22 of 2025. [Gazette Extraordinary No. 2498/16](https://documents.gov.lk/view/egz/2026/7/2498-16_E.pdf) of 22 July 2026 appointed 1 January 2027 as the date on which sections 2 and 3 and Parts I and III of the Act come into operation; other provisions follow separate orders. Confirm the current position and your obligations with the [Data Protection Authority](https://www.dpa.gov.lk/) or legal counsel, and ask each vendor how access control, storage and breach handling would work. Separately, the Private Medical Institutions (Registration) Act, No. 21 of 2006 requires a private medical institution to operate under a Certificate of Registration; confirm whether your registration carries record-keeping expectations that affect how software is configured.",
     },
     {
       type: "paragraph",
-      text: "Our page on [hospital management software for Sri Lankan providers](/hospital-management-software-sri-lanka) lists these local considerations with links to the official sources.",
+      text: "These are points to check, not legal advice, and no software makes a hospital compliant by itself.",
     },
 
     { type: "heading", level: 2, id: "challenges-in-hospital-software-implementation", text: "Challenges in Hospital Software Implementation and How to Address Them" },
@@ -325,30 +373,11 @@ export const hospitalManagementSystemSriLanka: BlogPost = {
     { type: "heading", level: 2, id: "how-nalam-healthcare-supports-modern-hospital-management", text: "How NALAM Healthcare Supports Modern Hospital Management" },
     {
       type: "paragraph",
-      text: "NALAM Healthcare's [Hospital Management System](/solutions/hospital-management-system) manages the complete patient journey, from registration and appointments to consultation, admission, treatment, discharge and follow-up, through one connected platform. Its documented capabilities are:",
-    },
-    {
-      type: "list",
-      items: [
-        "Registration to discharge: each stage picks up from the last, so patient details are not re-entered as the patient moves through the hospital.",
-        "Doctor and patient care: doctors see the patient's information and history during consultation, with doctor availability, consultations and workload visible in one view.",
-        "Inpatient, emergency and surgery: admissions, emergency cases and surgeries are managed inside the same software rather than separate registers.",
-        "Laboratory, radiology and pharmacy: connected to the rest of the hospital, so orders, results, prescriptions, dispensing and stock movement stay in sync.",
-        "Billing and insurance: itemized billing across consultations, tests and procedures, with insurance workflows built into the billing and claims process.",
-        "Hospital stock: tracked with expiry visibility.",
-        "Complete patient history: every visit, treatment, lab result and prescription in one chronological record.",
-        "Hospital overview: patient volume, revenue and department performance in one view.",
-        "Role and access management, so each user sees what their role requires.",
-        "Customization around the hospital's workflow.",
-      ],
+      text: "NALAM Healthcare's [Hospital Management System](/solutions/hospital-management-system) follows the approach described in this guide: one connected platform for the patient journey from registration and appointments to consultation, admission, treatment, discharge and follow-up. Inpatient, emergency and surgery records sit in the same software, laboratory, radiology and pharmacy are connected to the rest of the hospital, billing is itemized with insurance workflows built in, and administrators get a hospital overview with role and access management. It can also connect with NALAM's Laboratory and Clinic Management Systems.",
     },
     {
       type: "paragraph",
-      text: "The Hospital Management System can run on its own or connect with NALAM's Laboratory and Clinic Management Systems. When the hospital and laboratory systems are connected, doctors can order tests directly and results flow back into the patient's hospital record.",
-    },
-    {
-      type: "paragraph",
-      text: "NALAM Software is based in Salem, Tamil Nadu, India. We do not claim Sri Lankan customers, a local office, Sinhala or Tamil language support, or approval or compliance under any Sri Lankan regulation. Discuss your language, hosting, support and regulatory needs with our team and get confirmation in writing before you decide.",
+      text: "NALAM Software is based in Salem, Tamil Nadu, India. We do not claim Sri Lankan customers, a local office, Sinhala or Tamil language support, or approval, certification or compliance under any Sri Lankan law. For product details, local points to raise with our team and a demonstration, see [NALAM for Sri Lankan hospitals](/hospital-management-software-sri-lanka).",
     },
 
     { type: "heading", level: 2, id: "conclusion", text: "Conclusion" },
@@ -358,7 +387,7 @@ export const hospitalManagementSystemSriLanka: BlogPost = {
     },
     {
       type: "paragraph",
-      text: "Choose a system by mapping your workflows first, checking local requirements early and planning implementation carefully. To see how NALAM Healthcare's Hospital Management System could fit your hospital, [contact our team to request a product demonstration](/contact).",
+      text: "Choose a system by mapping your workflows first, checking local requirements early and planning implementation carefully. When you are ready to evaluate software, [explore NALAM Healthcare's hospital software for Sri Lanka and request a product demonstration](/hospital-management-software-sri-lanka).",
     },
   ],
   faqs: [
