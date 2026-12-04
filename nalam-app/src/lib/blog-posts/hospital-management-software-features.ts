@@ -76,7 +76,7 @@ export const hospitalManagementSoftwareFeatures: BlogPost = {
     { type: "heading", level: 3, text: "Laboratory and Radiology Integration" },
     {
       type: "paragraph",
-      text: "Hospital laboratory integration matters because a large share of clinical decisions depend on test results reaching the doctor quickly and attached to the right patient. Look for software where laboratory and radiology orders and results are connected to the main patient record, rather than living in a separate system that has to be checked independently. Nalam's Hospital Management System keeps laboratory, radiology and pharmacy connected to the rest of the hospital, so orders, results and prescriptions stay in sync across departments.",
+      text: "Hospital laboratory integration matters because a large share of clinical decisions depend on test results reaching the doctor quickly and attached to the right patient. Look for software where laboratory and radiology orders and results are connected to the main patient record, rather than living in a separate system that has to be checked independently. Nalam's Hospital Management System keeps laboratory, radiology and pharmacy connected to the rest of the hospital, so orders, results and prescriptions stay in sync across departments. If you are weighing the laboratory side in more detail, our article on [laboratory workflow, quality control and report validation](/blog/laboratory-management-system-key-features) covers it.",
     },
     { type: "heading", level: 3, text: "Pharmacy Management" },
     {

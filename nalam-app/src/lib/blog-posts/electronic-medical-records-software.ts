@@ -146,7 +146,7 @@ export const electronicMedicalRecordsSoftware: BlogPost = {
     { type: "heading", level: 3, text: "Laboratory and Diagnostic Integration" },
     {
       type: "paragraph",
-      text: "EMR software with laboratory integration connects the patient record to a [laboratory management system](/solutions/laboratory-management-system), and in many products to radiology and other diagnostic services. The doctor orders an investigation from the consultation screen, the laboratory receives it with the correct patient details, and the finished report appears in the record.",
+      text: "EMR software with laboratory integration connects the patient record to a [laboratory management system](/solutions/laboratory-management-system), and in many products to radiology and other diagnostic services. The doctor orders an investigation from the consultation screen, the laboratory receives it with the correct patient details, and the finished report appears in the record. Our guide to [what a laboratory system needs to handle between order and report](/blog/laboratory-management-system-key-features) explains the lab side of that exchange.",
     },
     {
       type: "paragraph",

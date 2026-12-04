@@ -98,7 +98,7 @@ export const hospitalPatientFlowManagement: BlogPost = {
     { type: "heading", level: 2, text: "Consultation Workflow: Keeping the Doctor's Time Productive" },
     {
       type: "paragraph",
-      text: "Once a patient reaches the consultation room, flow depends on whether the doctor already has what is needed: history, vitals, earlier prescriptions and any relevant lab or radiology results. [Nalam's Hospital Management System](/solutions/hospital-management-system) is built so that laboratory, radiology and pharmacy stay connected to the rest of the hospital, which means results and prescriptions move with the patient's record instead of being chased down separately.",
+      text: "Once a patient reaches the consultation room, flow depends on whether the doctor already has what is needed: history, vitals, earlier prescriptions and any relevant lab or radiology results. [Nalam's Hospital Management System](/solutions/hospital-management-system) is built so that laboratory, radiology and pharmacy stay connected to the rest of the hospital, which means results and prescriptions move with the patient's record instead of being chased down separately. For how a laboratory itself keeps samples and reports moving, see [this explanation of sample-to-report workflow in a lab](/blog/laboratory-management-system-key-features).",
     },
     {
       type: "paragraph",

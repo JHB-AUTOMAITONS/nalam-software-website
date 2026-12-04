@@ -228,7 +228,7 @@ export const hospitalManagementSystemSriLanka: BlogPost = {
     { type: "heading", level: 3, id: "laboratory-management", text: "Laboratory Management" },
     {
       type: "paragraph",
-      text: "Laboratory management connects test orders with sample collection, processing, validation and reporting. Where the hospital's laboratory is integrated, results return to the patient's record instead of being carried on paper. Specialized needs such as barcode sample tracking or analyser integration are usually handled by a dedicated [laboratory management system](/solutions/laboratory-management-system).",
+      text: "Laboratory management connects test orders with sample collection, processing, validation and reporting. Where the hospital's laboratory is integrated, results return to the patient's record instead of being carried on paper. Specialized needs such as barcode sample tracking or analyser integration are usually handled by a dedicated [laboratory management system](/solutions/laboratory-management-system). To see what those needs involve in practice, read about [analyzer integration, sample tracking and result validation in lab software](/blog/laboratory-management-system-key-features).",
     },
 
     { type: "heading", level: 3, id: "radiology-management", text: "Radiology Management" },

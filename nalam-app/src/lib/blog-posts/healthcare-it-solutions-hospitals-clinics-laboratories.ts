@@ -117,7 +117,7 @@ export const healthcareItSolutionsHospitalsClinicsLaboratories: BlogPost = {
     { type: "heading", level: 3, text: "Laboratory Information Management System (LIMS)" },
     {
       type: "paragraph",
-      text: "A laboratory information management system manages the path from test order to final report: registration, sample collection, processing, validation, authorisation and report delivery. Useful capabilities include barcode-based sample tracking, capturing results directly from lab machines, and reagent and expiry tracking. Software supports a laboratory's quality processes, but it does not by itself confer accreditation. Bodies such as [NABL](https://nabl-india.org) set the accreditation requirements laboratories must meet.",
+      text: "A laboratory information management system manages the path from test order to final report: registration, sample collection, processing, validation, authorisation and report delivery. Useful capabilities include barcode-based sample tracking, capturing results directly from lab machines, and reagent and expiry tracking. Software supports a laboratory's quality processes, but it does not by itself confer accreditation. Bodies such as [NABL](https://nabl-india.org) set the accreditation requirements laboratories must meet. For a closer look at the day-to-day workflow, see our guide to [how a lab runs from sample collection to report delivery](/blog/laboratory-management-system-key-features).",
     },
     { type: "heading", level: 3, text: "Electronic Medical Records (EMR)" },
     {
