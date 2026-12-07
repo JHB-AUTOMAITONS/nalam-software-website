@@ -18,7 +18,7 @@ export const hospitalPatientFlowManagement: BlogPost = {
   primaryKeyword: "hospital patient management system",
   secondaryKeywords: [
     "patient flow management in hospitals",
-    "hospital queue management system",
+    "OPD waiting time management",
     "hospital OPD management software",
     "patient waiting time management",
     "hospital appointment management software",
@@ -75,14 +75,14 @@ export const hospitalPatientFlowManagement: BlogPost = {
       text: "A [hospital management system](/solutions/hospital-management-system) that captures registration once and carries it through appointments, consultation, admission and discharge removes the need to re-enter the same information at each stage. That is a core part of how Nalam's Hospital Management System is designed to work, with each stage of the patient journey picking up where the last one left off.",
     },
 
-    { type: "heading", level: 2, text: "OPD Queue Management and Patient Flow" },
+    { type: "heading", level: 2, text: "OPD Waiting Time and Patient Flow" },
     {
       type: "paragraph",
-      text: "Outpatient departments are usually where waiting time is most visible. A hospital queue management system gives both patients and staff a clearer view of where things stand: who is next, how many patients are waiting for a particular doctor, and which consultation rooms are free. That visibility alone does not remove demand, but it does remove the uncertainty that makes waiting feel worse and that leads to patients crowding a single desk asking for updates.",
+      text: "Outpatient departments are usually where waiting time is most visible. Clear queue visibility gives both patients and staff a better view of where things stand: who is next, how many patients are waiting for a particular doctor, and which consultation rooms are free. That visibility alone does not remove demand, but it does remove the uncertainty that makes waiting feel worse and that leads to patients crowding a single desk asking for updates.",
     },
     {
       type: "paragraph",
-      text: "Connecting the queue to registration and appointment data also helps staff plan the next hour rather than just the next patient. If a hospital OPD management software module can show that a particular doctor is running behind, reception staff can inform waiting patients and adjust walk-in intake accordingly, instead of letting a queue build up unannounced.",
+      text: "Connecting the queue to registration and appointment data also helps staff plan the next hour rather than just the next patient. If a hospital OPD management software module can show that a particular doctor is running behind, reception staff can inform waiting patients and adjust walk-in intake accordingly, instead of letting a queue build up unannounced. For a closer look at how queue organization, tokens and OPD sequencing work, see our guide to a [hospital queue management system](/blog/hospital-queue-management-system).",
     },
 
     { type: "heading", level: 2, text: "Appointment Scheduling and Doctor Availability" },

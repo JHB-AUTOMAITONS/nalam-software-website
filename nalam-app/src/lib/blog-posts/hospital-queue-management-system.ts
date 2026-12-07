@@ -15,7 +15,7 @@ import type { BlogPost } from "../blog";
  * that post. Consider removing the keyword from that post's
  * secondaryKeywords once this one is approved.
  *
- * NALAM claims stay within constants.ts / solutions-content.ts (HMS):
+ * Brand: the site's registered brand is "Nalam Software" (siteConfig, Organization schema, footer, title template); this post uses it in body, CTA and byline. NALAM claims stay within constants.ts / solutions-content.ts (HMS):
  * registration-to-discharge journey, appointments, doctor availability,
  * consultations and workload in one view, inpatient/emergency/surgery,
  * connected laboratory/radiology/pharmacy, itemized billing and insurance
@@ -279,10 +279,10 @@ export const hospitalQueueManagementSystem: BlogPost = {
       text: "In a demo, ask the vendor to show a booked and a walk-in patient in the same session, to say which features are built in and which need extra hardware or integrations, and to show what happens to the queue when a doctor is delayed.",
     },
 
-    { type: "heading", level: 2, text: "How NALAM Healthcare Supports Digital Hospital Workflows" },
+    { type: "heading", level: 2, text: "How Nalam Software Supports Digital Hospital Workflows" },
     {
       type: "paragraph",
-      text: "NALAM Healthcare provides a [Hospital Management System](/solutions/hospital-management-system) that connects the patient journey from registration and appointments through consultation, admission, treatment, discharge and follow-up. Registration, doctors, laboratory, radiology, pharmacy and billing work from the same patient record instead of separate registers.",
+      text: "Nalam Software provides a [Hospital Management System](/solutions/hospital-management-system) that connects the patient journey from registration and appointments through consultation, admission, treatment, discharge and follow-up. Registration, doctors, laboratory, radiology, pharmacy and billing work from the same patient record instead of separate registers.",
     },
     {
       type: "paragraph",
@@ -301,7 +301,7 @@ export const hospitalQueueManagementSystem: BlogPost = {
     },
     {
       type: "paragraph",
-      text: "Looking to organize your hospital operations and improve patient workflows? Explore NALAM Healthcare's [hospital management solution](/solutions/hospital-management-system), or [talk to our team](/contact) about how your OPD runs today and what could be customized around it.",
+      text: "Looking to organize your hospital operations and improve patient workflows? Explore Nalam Software's [hospital management solution](/solutions/hospital-management-system), or [talk to our team](/contact) about how your OPD runs today and what could be customized around it.",
     },
 
     { type: "heading", level: 2, text: "Conclusion" },
@@ -311,7 +311,7 @@ export const hospitalQueueManagementSystem: BlogPost = {
     },
     {
       type: "paragraph",
-      text: "Start where patients wait longest, fix registration and scheduling, then add supporting tools. To see how connected hospital software could support your workflows, you are welcome to [contact NALAM Healthcare](/contact).",
+      text: "Start where patients wait longest, fix registration and scheduling, then add supporting tools. To see how connected hospital software could support your workflows, you are welcome to [contact Nalam Software](/contact).",
     },
   ],
   faqHeading: "Frequently Asked Questions",
