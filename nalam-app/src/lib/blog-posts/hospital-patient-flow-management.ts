@@ -82,7 +82,7 @@ export const hospitalPatientFlowManagement: BlogPost = {
     },
     {
       type: "paragraph",
-      text: "Connecting the queue to registration and appointment data also helps staff plan the next hour rather than just the next patient. If a hospital OPD management software module can show that a particular doctor is running behind, reception staff can inform waiting patients and adjust walk-in intake accordingly, instead of letting a queue build up unannounced. For a closer look at how queue organization, tokens and OPD sequencing work, see our guide to a [hospital queue management system](/blog/hospital-queue-management-system).",
+      text: "Connecting the queue to registration and appointment data also helps staff plan the next hour rather than just the next patient. If a hospital [OPD management software](/blog/opd-management-software) module can show that a particular doctor is running behind, reception staff can inform waiting patients and adjust walk-in intake accordingly, instead of letting a queue build up unannounced. For a closer look at how queue organization, tokens and OPD sequencing work, see our guide to a [hospital queue management system](/blog/hospital-queue-management-system).",
     },
 
     { type: "heading", level: 2, text: "Appointment Scheduling and Doctor Availability" },
