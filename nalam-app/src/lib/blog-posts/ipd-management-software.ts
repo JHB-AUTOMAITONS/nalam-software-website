@@ -256,7 +256,7 @@ export const ipdManagementSoftware: BlogPost = {
     },
     {
       type: "paragraph",
-      text: "Larger operations bring more users, roles and complex bills, so role-based access, reliable reports and training matter more. Admissions from outpatient clinics should not need re-registration, which is why many hospitals review [OPD management software](/blog/opd-management-software) and inpatient workflows together.",
+      text: "Larger operations bring more users, roles and complex bills, so role-based access, reliable reports and training matter more. Our guide to [multi specialty hospital management software](/blog/multi-specialty-hospital-management-software) covers how all departments connect. Admissions from outpatient clinics should not need re-registration, which is why many hospitals review [OPD management software](/blog/opd-management-software) and inpatient workflows together.",
     },
 
     { type: "heading", level: 2, text: "How to Choose the Right IPD Management Software in India" },

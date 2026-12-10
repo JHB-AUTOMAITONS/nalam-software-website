@@ -36,6 +36,7 @@ import { hospitalQueueManagementSystem } from "./blog-posts/hospital-queue-manag
 import { hospitalPatientFlowManagement } from "./blog-posts/hospital-patient-flow-management";
 import { labManagementSoftwareKeyFeatures } from "./blog-posts/lab-management-software-key-features";
 import { laboratoryManagementSystemKeyFeatures } from "./blog-posts/laboratory-management-system-key-features";
+import { multiSpecialtyHospitalManagementSoftware } from "./blog-posts/multi-specialty-hospital-management-software";
 import { ipdManagementSoftware } from "./blog-posts/ipd-management-software";
 import { limsSoftwareForHospitals } from "./blog-posts/lims-software-for-hospitals";
 import { manualVsDigitalHospitalManagement } from "./blog-posts/manual-vs-digital-hospital-management";
@@ -90,6 +91,7 @@ export interface BlogPost {
 
 async function loadPosts(): Promise<BlogPost[]> {
   return [
+    multiSpecialtyHospitalManagementSoftware,
     ipdManagementSoftware,
     opdManagementSoftware,
     hospitalQueueManagementSystem,
