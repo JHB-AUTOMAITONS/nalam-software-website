@@ -82,6 +82,8 @@ export interface ArticleSchemaInput {
   authorName: string;
   authorType?: "Person" | "Organization";
   image?: string;
+  /** BCP 47 tag; defaults to en-US. */
+  inLanguage?: string;
 }
 
 /** BlogPosting schema for /blog/[slug] pages. */
@@ -99,7 +101,7 @@ export function buildArticleSchema(article: ArticleSchemaInput) {
     author: { "@type": article.authorType ?? "Organization", name: article.authorName },
     publisher: { "@id": `${siteConfig.url}/#organization` },
     ...(article.image ? { image: new URL(article.image, siteConfig.url).toString() } : {}),
-    inLanguage: "en-US",
+    inLanguage: article.inLanguage ?? "en-US",
   };
 }
 

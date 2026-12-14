@@ -181,6 +181,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           authorName: post.author.name,
           authorType: post.author.type,
           image: post.coverImage?.src,
+          inLanguage: post.inLanguage,
         })}
       />
       {post.faqs && post.faqs.length > 0 ? <JsonLd data={buildFaqSchema(post.faqs)} /> : null}
@@ -237,7 +238,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               {post.content.map((block, index) => (
                 <ArticleBlock key={`${block.type}-${index}`} block={block} />
               ))}
-              {post.faqs && post.faqs.length > 0 ? (
+              {post.faqs && post.faqs.length > 0 && !post.faqsInContent ? (
                 <>
                   <h2 id="faqs" className="scroll-mt-32 pt-4 font-display text-2xl font-medium leading-tight text-navy-950 sm:text-3xl">
                     {post.faqHeading ?? "FAQs"}

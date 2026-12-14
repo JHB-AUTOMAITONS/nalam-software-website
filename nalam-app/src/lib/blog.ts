@@ -45,6 +45,7 @@ import { medicalPracticeManagementSoftware } from "./blog-posts/medical-practice
 import { opdManagementSoftware } from "./blog-posts/opd-management-software";
 import { pathologyLabSoftwareGuide } from "./blog-posts/pathology-lab-software-guide";
 import { pathologyReportSoftwareSingapore } from "./blog-posts/pathology-report-software-singapore";
+import { popiaHealthcareDataSecuritySouthAfrica } from "./blog-posts/popia-healthcare-data-security-south-africa";
 
 /** Structured article body. Swap for MDX/rich text if the CMS provides it. */
 export type BlogContentBlock =
@@ -87,10 +88,19 @@ export interface BlogPost {
   faqs?: { question: string; answer: string }[];
   /** Optional H2 for the FAQ section. Defaults to "FAQs". */
   faqHeading?: string;
+  /**
+   * When true, the article template does not append its own FAQ section: the
+   * FAQ is already written into `content` (so it can sit before the takeaways
+   * and conclusion). `faqs` still feeds the FAQPage JSON-LD.
+   */
+  faqsInContent?: boolean;
+  /** Optional BCP 47 language tag for Article JSON-LD. Defaults to "en-US". */
+  inLanguage?: string;
 }
 
 async function loadPosts(): Promise<BlogPost[]> {
   return [
+    popiaHealthcareDataSecuritySouthAfrica,
     multiSpecialtyHospitalManagementSoftware,
     ipdManagementSoftware,
     opdManagementSoftware,
