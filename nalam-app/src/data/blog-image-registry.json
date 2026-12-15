@@ -1,0 +1,125 @@
+{
+  "images": {
+    "digital-medical-records-software-hospitals": {
+      "src": "/images/blog/digital-medical-records-software-hospitals-featured-image.webp",
+      "sha256": "6f41242f6dcde12c20d1713b973d481ef8df1b4bcc08c85a4d155bb3449f6067",
+      "dhash": "fbbbb3fbdbd9df9b",
+      "width": 1200,
+      "height": 630,
+      "bytes": 39470,
+      "alt": "Digital medical records software for hospitals managing patient medical records and healthcare documentation",
+      "source": "pre-registry",
+      "generatedAt": null
+    },
+    "electronic-health-record-emr-software": {
+      "src": "/images/blog/electronic-health-record-emr-software-featured-image.webp",
+      "sha256": "182f1f3891280a4b69d9afe71ec580545929e4f951cc1c822d7e93b46e6ab863",
+      "dhash": "e8ba6aeaea5afbf9",
+      "width": 1200,
+      "height": 630,
+      "bytes": 50400,
+      "alt": "Electronic health record EMR software for hospitals managing digital patient health records",
+      "source": "pre-registry",
+      "generatedAt": null
+    },
+    "emergency-medical-records-software": {
+      "src": "/images/blog/emergency-medical-records-software-featured-image.webp",
+      "sha256": "96d271e6f224c0b728c9d1e52931331387c1e96ec8b78c69142e6c3b4a11e4e6",
+      "dhash": "e8ba6aeaeafafbf9",
+      "width": 1200,
+      "height": 630,
+      "bytes": 49044,
+      "alt": "Emergency medical records software for digitally managing hospital emergency patient records",
+      "source": "pre-registry",
+      "generatedAt": null
+    },
+    "health-management-information-systems-vs-fragmented-tools": {
+      "src": "/images/blog/health-management-information-systems-vs-fragmented-tools.webp",
+      "sha256": "aabbf897961b0aac5ad70fa3676a5e627f1409054a2110eeb931e2fdc9de3304",
+      "dhash": "2422226420094801",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 127392,
+      "alt": "Illustration comparing connected care, where one HMIS links patient data, clinical workflows, reports and billing, with fragmented tools such as separate lab, EMR, billing, radiology, appointment and reporting systems",
+      "source": "pre-registry",
+      "generatedAt": null
+    },
+    "hospital-management-system-sri-lanka": {
+      "src": "/images/blog/hospital-management-system-sri-lanka-featured-image.webp",
+      "sha256": "9e84379e1d1bb8440414a96cffd83f67741745348c9d66917bed443323e06f82",
+      "dhash": "3674343c36e6d6ce",
+      "width": 1200,
+      "height": 630,
+      "bytes": 38430,
+      "alt": "Hospital management system in Sri Lanka helping modern hospitals manage digital healthcare operations",
+      "source": "pre-registry",
+      "generatedAt": null
+    },
+    "hospital-queue-management-system": {
+      "src": "/images/blog/hospital-queue-management-system-featured-image.webp",
+      "sha256": "e164671de750775afb6e48c7c5fc9df0c304a6b4ce3b1c79831392e7e545ba0e",
+      "dhash": "b2b2d2c6465e0000",
+      "width": 1200,
+      "height": 630,
+      "bytes": 20574,
+      "alt": "Hospital queue management system helping organize patient flow and reduce waiting time",
+      "source": "pre-registry",
+      "generatedAt": null
+    },
+    "ipd-management-software": {
+      "src": "/images/blog/ipd-management-software-featured-image.webp",
+      "sha256": "b07ff4383bcc3771a4846913f5736c3c4a35533ed335a3c8fc610c9d43903836",
+      "dhash": "1cbb4c24dc4c4800",
+      "width": 1200,
+      "height": 630,
+      "bytes": 14632,
+      "alt": "IPD management software for Indian hospitals managing inpatient admissions and patient care workflows",
+      "source": "pre-registry",
+      "generatedAt": null
+    },
+    "lims-software-for-hospitals": {
+      "src": "/images/blog/lims-software-for-hospitals-featured-image.webp",
+      "sha256": "d805cadd81793625150ac64054326d8043cd165912667f2b4f01d8d8d353fd6f",
+      "dhash": "79fc4c66d363f3db",
+      "width": 1200,
+      "height": 630,
+      "bytes": 49390,
+      "alt": "LIMS software for hospitals managing digital laboratory operations and sample workflows",
+      "source": "pre-registry",
+      "generatedAt": null
+    },
+    "medical-practice-management-software": {
+      "src": "/images/blog/medical-practice-management-software.webp",
+      "sha256": "f01c52a0c5fe5d7fd68aa32d35cfc5b8fa7b6d205a606ea56b386244061ece2b",
+      "dhash": "3e7cf06868f9d494",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 14528,
+      "alt": "Medical practice management software for doctors and clinics, shown as a dashboard with scheduling, patient and billing panels",
+      "source": "pre-registry",
+      "generatedAt": null
+    },
+    "multi-specialty-hospital-management-software": {
+      "src": "/images/blog/multi-specialty-hospital-management-software-featured-image.webp",
+      "sha256": "7eb40ff865b3ae7deb4d52e5f4194481b736ac4cdf98de9cd00f13403d7a52ca",
+      "dhash": "0c69694d4969690c",
+      "width": 1200,
+      "height": 630,
+      "bytes": 27648,
+      "alt": "Multi specialty hospital management software connecting hospital departments and patient workflows",
+      "source": "pre-registry",
+      "generatedAt": null
+    },
+    "opd-management-software": {
+      "src": "/images/blog/opd-management-software-featured-image.webp",
+      "sha256": "2e555ca797ef78cd23b71aa64811ca2f40a7ed9332143cfda036b71a8a99fc60",
+      "dhash": "e4e5e9aaa6622000",
+      "width": 1200,
+      "height": 630,
+      "bytes": 15032,
+      "alt": "OPD management software for hospitals managing outpatient registration and consultation workflows",
+      "source": "pre-registry",
+      "generatedAt": null
+    }
+  }
+}
