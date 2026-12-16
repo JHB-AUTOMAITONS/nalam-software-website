@@ -39,6 +39,7 @@ import { laboratoryManagementSystemKeyFeatures } from "./blog-posts/laboratory-m
 import { multiSpecialtyHospitalManagementSoftware } from "./blog-posts/multi-specialty-hospital-management-software";
 import { ipdManagementSoftware } from "./blog-posts/ipd-management-software";
 import { laboratorySampleTrackingSoftware } from "./blog-posts/laboratory-sample-tracking-software";
+import { laboratoryTurnaroundTime } from "./blog-posts/laboratory-turnaround-time";
 import { limsSoftwareForHospitals } from "./blog-posts/lims-software-for-hospitals";
 import { manualVsDigitalHospitalManagement } from "./blog-posts/manual-vs-digital-hospital-management";
 import { medicalAppointmentSchedulingSoftware } from "./blog-posts/medical-appointment-scheduling-software";
@@ -101,6 +102,7 @@ export interface BlogPost {
 
 async function loadPosts(): Promise<BlogPost[]> {
   return [
+    laboratoryTurnaroundTime,
     laboratorySampleTrackingSoftware,
     popiaHealthcareDataSecuritySouthAfrica,
     multiSpecialtyHospitalManagementSoftware,
