@@ -29,6 +29,7 @@ import { hospitaalbestuursagtewareSuidAfrika } from "./blog-posts/hospitaalbestu
 import { hospitalAdministrationSoftwareGuide } from "./blog-posts/hospital-administration-software-guide";
 import { hospitalInformationSystemVsHospitalManagementSystem } from "./blog-posts/hospital-information-system-vs-hospital-management-system";
 import { hospitalManagementSoftwareCostIndia } from "./blog-posts/hospital-management-software-cost-india";
+import { hospitalManagementSystemImplementation } from "./blog-posts/hospital-management-system-implementation";
 import { hospitalManagementSystemSriLanka } from "./blog-posts/hospital-management-system-sri-lanka";
 import { hospitalManagementSoftwareFeatures } from "./blog-posts/hospital-management-software-features";
 import { hospitalManagementSoftwarePatientDataSecurity } from "./blog-posts/hospital-management-software-patient-data-security";
@@ -102,6 +103,7 @@ export interface BlogPost {
 
 async function loadPosts(): Promise<BlogPost[]> {
   return [
+    hospitalManagementSystemImplementation,
     laboratoryTurnaroundTime,
     laboratorySampleTrackingSoftware,
     popiaHealthcareDataSecuritySouthAfrica,
