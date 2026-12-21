@@ -33,6 +33,7 @@ import { hospitalManagementSystemImplementation } from "./blog-posts/hospital-ma
 import { hospitalManagementSystemSriLanka } from "./blog-posts/hospital-management-system-sri-lanka";
 import { hospitalManagementSoftwareFeatures } from "./blog-posts/hospital-management-software-features";
 import { hospitalManagementSoftwarePatientDataSecurity } from "./blog-posts/hospital-management-software-patient-data-security";
+import { hospitalStaffManagementSoftware } from "./blog-posts/hospital-staff-management-software";
 import { hospitalQueueManagementSystem } from "./blog-posts/hospital-queue-management-system";
 import { hospitalPatientFlowManagement } from "./blog-posts/hospital-patient-flow-management";
 import { labManagementSoftwareKeyFeatures } from "./blog-posts/lab-management-software-key-features";
@@ -103,6 +104,7 @@ export interface BlogPost {
 
 async function loadPosts(): Promise<BlogPost[]> {
   return [
+    hospitalStaffManagementSoftware,
     hospitalManagementSystemImplementation,
     laboratoryTurnaroundTime,
     laboratorySampleTrackingSoftware,
