@@ -3,6 +3,7 @@ import { Container } from "@/components/ui/Container";
 import { Logo } from "@/components/ui/Logo";
 import { products, routes, siteConfig } from "@/lib/constants";
 import { countryPageList } from "@/lib/country-pages";
+import { salemPage } from "@/lib/location-pages";
 import { pharmacyPagePath } from "@/lib/pharmacy-page-content";
 
 const solutionLinks = [
@@ -18,6 +19,11 @@ const companyLinks = [
   { label: "About", href: routes.about },
   { label: "Blog", href: routes.blog },
   { label: "Contact", href: routes.contact },
+];
+
+const locationLinks = [
+  { label: "Hospital Management Software in Salem", href: salemPage.path },
+  { label: "Healthcare Software in Salem", href: salemPage.path },
 ];
 
 // The FAQ lives only on the homepage, so this intentionally stays an in-page anchor.
@@ -77,6 +83,24 @@ export function Footer() {
               </li>
             ))}
             {resourceLinks.map((link) => (
+              <li key={link.label}>
+                <Link
+                  href={link.href}
+                  className="text-sm text-slate-600 transition-colors hover:text-navy-950"
+                >
+                  {link.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        <nav aria-label="Locations">
+          <h2 className="font-mono text-xs font-medium uppercase tracking-[0.16em] text-emerald-onlight">
+            Locations
+          </h2>
+          <ul className="mt-2.5 flex flex-col gap-2 sm:mt-5 sm:gap-3">
+            {locationLinks.map((link) => (
               <li key={link.label}>
                 <Link
                   href={link.href}

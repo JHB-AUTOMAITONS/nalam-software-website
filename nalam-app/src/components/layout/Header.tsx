@@ -13,10 +13,12 @@ import { Button } from "@/components/ui/Button";
 import { Logo } from "@/components/ui/Logo";
 import { navigation } from "@/lib/constants";
 import { countryPageList } from "@/lib/country-pages";
+import { locationPageList, upcomingLocations } from "@/lib/location-pages";
 
 interface NavChild {
   label: string;
-  href: string;
+  /** Omitted for locations that have no page yet (rendered as "Coming soon", not a link). */
+  href?: string;
 }
 
 interface NavItem {
@@ -31,9 +33,24 @@ const countriesItem: NavItem = {
   children: countryPageList.map((country) => ({ label: country.country, href: country.path })),
 };
 
-/** Existing primary navigation with the Countries dropdown placed after Solutions. */
+/** Published location pages link out; upcoming cities are listed without a link until their pages exist. */
+const locationsItem: NavItem = {
+  label: "Locations",
+  children: [
+    ...locationPageList.map((location) => ({ label: location.navLabel, href: location.path })),
+    ...upcomingLocations.map((location) => ({ label: location.label })),
+  ],
+};
+
+/** Existing primary navigation with Countries and Locations dropdowns placed after Solutions. */
 const navItems: NavItem[] = (navigation.main as NavItem[]).flatMap((item) =>
-  item.label === "Solutions" ? [item, countriesItem] : [item]
+  item.label === "Solutions" ? [item, countriesItem, locationsItem] : [item]
+);
+
+const comingSoonBadge = (
+  <span className="ml-2 shrink-0 whitespace-nowrap rounded-full bg-navy-900/[0.06] px-2 py-0.5 text-[0.65rem] font-medium uppercase tracking-wide text-slate-500">
+    Coming soon
+  </span>
 );
 
 function getPrefersReducedMotion() {
@@ -171,7 +188,7 @@ export function Header() {
                       server-rendered; `invisible` also removes them from the tab order while closed. */}
                   <div
                     id={`menu-${item.label}`}
-                    className={`absolute left-1/2 top-full w-64 -translate-x-1/2 pt-3 transition-[opacity,transform,visibility] duration-200 motion-reduce:transition-none ${
+                    className={`absolute left-1/2 top-full ${item.label === "Locations" ? "w-80" : "w-64"} -translate-x-1/2 pt-3 transition-[opacity,transform,visibility] duration-200 motion-reduce:transition-none ${
                       openMenu === item.label
                         ? "visible translate-y-0 opacity-100"
                         : "invisible pointer-events-none translate-y-2 opacity-0"
@@ -181,7 +198,8 @@ export function Header() {
                       className="overflow-hidden rounded-2xl border border-ice-500/20 p-2 shadow-elevated"
                       style={GLASS_SCROLLED}
                     >
-                      {item.children.map((child) => (
+                      {item.children.map((child) =>
+                        child.href ? (
                         <Link
                           key={child.href}
                           href={child.href}
@@ -191,7 +209,17 @@ export function Header() {
                         >
                           {child.label}
                         </Link>
-                      ))}
+                        ) : (
+                          <span
+                            key={child.label}
+                            aria-disabled="true"
+                            className="flex items-center rounded-xl px-4 py-3 text-sm font-medium text-slate-500"
+                          >
+                            {child.label}
+                            {comingSoonBadge}
+                          </span>
+                        )
+                      )}
                     </div>
                   </div>
                 </div>
@@ -279,7 +307,7 @@ export function Header() {
                           {item.children.map((child) => (
                             <Link
                               key={child.href}
-                              href={child.href}
+                              href={child.href as string}
                               onClick={() => setMobileOpen(false)}
                               className="rounded-lg px-2 py-2 text-sm text-navy-800/80 hover:text-teal-600"
                             >
@@ -317,7 +345,8 @@ export function Header() {
                         hidden={mobileExpanded !== item.label}
                         className="ml-3 flex flex-col gap-1 border-l border-navy-900/10 pl-4"
                       >
-                        {item.children?.map((child) => (
+                        {item.children?.map((child) =>
+                          child.href ? (
                           <Link
                             key={child.href}
                             href={child.href}
@@ -327,7 +356,17 @@ export function Header() {
                           >
                             {child.label}
                           </Link>
-                        ))}
+                          ) : (
+                            <span
+                              key={child.label}
+                              aria-disabled="true"
+                              className="flex items-center rounded-lg px-2 py-3 text-sm text-slate-500"
+                            >
+                              {child.label}
+                              {comingSoonBadge}
+                            </span>
+                          )
+                        )}
                       </div>
                     </div>
                   )
