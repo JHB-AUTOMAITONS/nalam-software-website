@@ -46,6 +46,7 @@ import { limsSoftwareForHospitals } from "./blog-posts/lims-software-for-hospita
 import { manualVsDigitalHospitalManagement } from "./blog-posts/manual-vs-digital-hospital-management";
 import { medicalAppointmentSchedulingSoftware } from "./blog-posts/medical-appointment-scheduling-software";
 import { medicalPracticeManagementSoftware } from "./blog-posts/medical-practice-management-software";
+import { pharmacyManagementSoftwareSriLanka } from "./blog-posts/pharmacy-management-software-sri-lanka";
 import { opdManagementSoftware } from "./blog-posts/opd-management-software";
 import { pathologyLabSoftwareGuide } from "./blog-posts/pathology-lab-software-guide";
 import { pathologyReportSoftwareSingapore } from "./blog-posts/pathology-report-software-singapore";
@@ -104,6 +105,7 @@ export interface BlogPost {
 
 async function loadPosts(): Promise<BlogPost[]> {
   return [
+    pharmacyManagementSoftwareSriLanka,
     hospitalStaffManagementSoftware,
     hospitalManagementSystemImplementation,
     laboratoryTurnaroundTime,
