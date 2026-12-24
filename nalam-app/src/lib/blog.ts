@@ -36,6 +36,7 @@ import { hospitalManagementSoftwarePatientDataSecurity } from "./blog-posts/hosp
 import { hospitalStaffManagementSoftware } from "./blog-posts/hospital-staff-management-software";
 import { hospitalQueueManagementSystem } from "./blog-posts/hospital-queue-management-system";
 import { hospitalPatientFlowManagement } from "./blog-posts/hospital-patient-flow-management";
+import { labReportingSoftware } from "./blog-posts/lab-reporting-software";
 import { labManagementSoftwareKeyFeatures } from "./blog-posts/lab-management-software-key-features";
 import { laboratoryManagementSystemKeyFeatures } from "./blog-posts/laboratory-management-system-key-features";
 import { multiSpecialtyHospitalManagementSoftware } from "./blog-posts/multi-specialty-hospital-management-software";
@@ -105,6 +106,7 @@ export interface BlogPost {
 
 async function loadPosts(): Promise<BlogPost[]> {
   return [
+    labReportingSoftware,
     pharmacyManagementSoftwareSriLanka,
     hospitalStaffManagementSoftware,
     hospitalManagementSystemImplementation,
