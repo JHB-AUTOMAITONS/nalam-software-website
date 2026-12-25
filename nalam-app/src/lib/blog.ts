@@ -51,6 +51,7 @@ import { pharmacyManagementSoftwareSriLanka } from "./blog-posts/pharmacy-manage
 import { opdManagementSoftware } from "./blog-posts/opd-management-software";
 import { pathologyLabSoftwareGuide } from "./blog-posts/pathology-lab-software-guide";
 import { pathologyReportSoftwareSingapore } from "./blog-posts/pathology-report-software-singapore";
+import { pharmacySoftwareInIndia } from "./blog-posts/pharmacy-software-in-india";
 import { popiaHealthcareDataSecuritySouthAfrica } from "./blog-posts/popia-healthcare-data-security-south-africa";
 
 /** Structured article body. Swap for MDX/rich text if the CMS provides it. */
@@ -106,6 +107,7 @@ export interface BlogPost {
 
 async function loadPosts(): Promise<BlogPost[]> {
   return [
+    pharmacySoftwareInIndia,
     labReportingSoftware,
     pharmacyManagementSoftwareSriLanka,
     hospitalStaffManagementSoftware,
