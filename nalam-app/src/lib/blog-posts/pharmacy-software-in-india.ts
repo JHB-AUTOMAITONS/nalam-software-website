@@ -54,7 +54,7 @@ export const pharmacySoftwareInIndia: BlogPost = {
   inLanguage: "en-IN",
   coverImage: {
     src: "/images/blog/pharmacy-software-in-india-featured-image.webp",
-    alt: "Pharmacy software in India for hospital and clinic medicine stock, batch expiry and billing",
+    alt: "Pharmacy software in India: pharmacist with a medicine stock screen showing batch numbers and expiry dates",
     width: 1200,
     height: 630,
   },
@@ -84,7 +84,7 @@ export const pharmacySoftwareInIndia: BlogPost = {
     { type: "heading", level: 2, id: "what-is-pharmacy-software", text: "What Is Pharmacy Software?" },
     {
       type: "paragraph",
-      text: "Pharmacy software is a system that manages how medicines are bought, stored, dispensed and billed. It is also called a pharmacy management system. The type you need depends on where the pharmacy sits.",
+      text: "Pharmacy software is a system that manages how medicines are bought, stored, dispensed and billed. It is also called a pharmacy management system. The type you need depends on where the pharmacy sits. Hospitals planning a wider rollout can also read about [hospital management system implementation](/blog/hospital-management-system-implementation), and clinics can see the [Clinic Management System](/solutions/clinic-management-system).",
     },
     {
       type: "table",
@@ -96,7 +96,7 @@ export const pharmacySoftwareInIndia: BlogPost = {
       ],
     },
 
-    { type: "heading", level: 2, id: "features-to-look-for", text: "Which Features Should Pharmacy Software Have?" },
+    { type: "heading", level: 2, id: "features-to-look-for", text: "Which Features Should Pharmacy Software in India Have?" },
     { type: "heading", level: 3, id: "medicine-catalogue", text: "Medicine Catalogue" },
     {
       type: "paragraph",
