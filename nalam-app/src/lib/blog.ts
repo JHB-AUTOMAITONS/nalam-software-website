@@ -31,6 +31,7 @@ import { hospitalInformationSystemVsHospitalManagementSystem } from "./blog-post
 import { hospitalManagementSoftwareCostIndia } from "./blog-posts/hospital-management-software-cost-india";
 import { hospitalManagementSystemImplementation } from "./blog-posts/hospital-management-system-implementation";
 import { hospitalManagementSystemSriLanka } from "./blog-posts/hospital-management-system-sri-lanka";
+import { hospitalManagementSoftwareGhana } from "./blog-posts/hospital-management-software-ghana";
 import { hospitalManagementSoftwareFeatures } from "./blog-posts/hospital-management-software-features";
 import { hospitalManagementSoftwarePatientDataSecurity } from "./blog-posts/hospital-management-software-patient-data-security";
 import { hospitalStaffManagementSoftware } from "./blog-posts/hospital-staff-management-software";
@@ -107,6 +108,7 @@ export interface BlogPost {
 
 async function loadPosts(): Promise<BlogPost[]> {
   return [
+    hospitalManagementSoftwareGhana,
     pharmacySoftwareInIndia,
     labReportingSoftware,
     pharmacyManagementSoftwareSriLanka,
