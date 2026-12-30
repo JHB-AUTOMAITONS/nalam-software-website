@@ -54,6 +54,11 @@ import { pathologyLabSoftwareGuide } from "./blog-posts/pathology-lab-software-g
 import { pathologyReportSoftwareSingapore } from "./blog-posts/pathology-report-software-singapore";
 import { pharmacySoftwareInIndia } from "./blog-posts/pharmacy-software-in-india";
 import { popiaHealthcareDataSecuritySouthAfrica } from "./blog-posts/popia-healthcare-data-security-south-africa";
+import { hospitalBillingSoftware } from "./blog-posts/hospital-billing-software";
+import { medicalBillingSoftware } from "./blog-posts/medical-billing-software";
+import { pharmacyBillingSoftware } from "./blog-posts/pharmacy-billing-software";
+import { medicalStoreSoftware } from "./blog-posts/medical-store-software";
+import { abdmSoftware } from "./blog-posts/abdm-software";
 
 /** Structured article body. Swap for MDX/rich text if the CMS provides it. */
 export type BlogContentBlock =
@@ -108,6 +113,11 @@ export interface BlogPost {
 
 async function loadPosts(): Promise<BlogPost[]> {
   return [
+    hospitalBillingSoftware,
+    medicalBillingSoftware,
+    pharmacyBillingSoftware,
+    medicalStoreSoftware,
+    abdmSoftware,
     hospitalManagementSoftwareGhana,
     pharmacySoftwareInIndia,
     labReportingSoftware,
