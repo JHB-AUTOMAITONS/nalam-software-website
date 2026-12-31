@@ -55,6 +55,7 @@ import { pathologyReportSoftwareSingapore } from "./blog-posts/pathology-report-
 import { pharmacySoftwareInIndia } from "./blog-posts/pharmacy-software-in-india";
 import { popiaHealthcareDataSecuritySouthAfrica } from "./blog-posts/popia-healthcare-data-security-south-africa";
 import { abdmSoftware } from "./blog-posts/abdm-software";
+import { medicalBillingSoftware } from "./blog-posts/medical-billing-software";
 
 /** Structured article body. Swap for MDX/rich text if the CMS provides it. */
 export type BlogContentBlock =
@@ -109,6 +110,7 @@ export interface BlogPost {
 
 async function loadPosts(): Promise<BlogPost[]> {
   return [
+    medicalBillingSoftware,
     abdmSoftware,
     hospitalManagementSoftwareGhana,
     pharmacySoftwareInIndia,

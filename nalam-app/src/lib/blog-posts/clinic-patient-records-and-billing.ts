@@ -87,7 +87,7 @@ export const clinicPatientRecordsAndBilling: BlogPost = {
     { type: "heading", level: 2, text: "Clinic Billing Management Software" },
     {
       type: "paragraph",
-      text: "Billing is where fragmented processes become most visible to the patient. If consultation charges, procedures, pharmacy items and package payments are tracked in separate places, generating an accurate final bill means pulling information together from several sources, often under time pressure while the patient is waiting at the counter. Clinic billing management software that draws directly from the consultation, procedure and pharmacy records avoids this reconciliation step, because the bill is built from the same data the clinic already captured during the visit.",
+      text: "Billing is where fragmented processes become most visible to the patient. If consultation charges, procedures, pharmacy items and package payments are tracked in separate places, generating an accurate final bill means pulling information together from several sources, often under time pressure while the patient is waiting at the counter. Clinic billing management software that draws directly from the consultation, procedure and pharmacy records avoids this reconciliation step, because the bill is built from the same data the clinic already captured during the visit. For a wider view across facility types, read our guide to [medical billing software](/blog/medical-billing-software).",
     },
     {
       type: "paragraph",
